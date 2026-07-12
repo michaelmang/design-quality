@@ -1,0 +1,16 @@
+{
+  "name": "design-quality",
+  "version": "0.1.0",
+  "description": "Open format, CLI, and agent skill for governing AI-generated design work.",
+  "type": "module",
+  "bin": { "design-quality": "./bin/design-quality.mjs" },
+  "files": ["bin", "skills", "DESIGN_QUALITY.MD", "SPECIFICATION.md", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "lint": "node ./bin/design-quality.mjs lint DESIGN_QUALITY.MD"
+  },
+  "keywords": ["design-systems", "design-tokens", "figma", "agents", "design-quality"],
+  "license": "MIT",
+  "dependencies": { "yaml": "^2.8.2", "zod": "^3.24.1" },
+  "engines": { "node": ">=20" }
+}

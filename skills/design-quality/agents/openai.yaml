@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Quality"
+  short_description: "Govern AI design quality with scenarios"
+  default_prompt: "Use $design-quality to validate DESIGN_QUALITY.MD and plan an AI design workflow."
